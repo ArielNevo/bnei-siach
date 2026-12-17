@@ -1,0 +1,900 @@
+{
+ "figures": [
+  {
+   "id": "moses",
+   "name": "משה רבנו",
+   "short": "משה",
+   "line": "מנהיג שביקש שישלחו מישהו אחר, ואז דיבר ארבעים שנה",
+   "years": "לפי ספר שמות ועד ספר דברים",
+   "disability": "כבד פה וכבד לשון",
+   "film": "M",
+   "scene": {
+    "title": "לא מחליפים אותו",
+    "when": "מול הסנה, שמות ג–ד",
+    "alt": "רועה זקן עומד יחף מול שיח בוער ונוגע בשפתיו. אחיו מגיע אליו מרחוק בזרועות פתוחות.",
+    "text": "משה רועה צאן, ומציעים לו להוציא עם שלם ממצרים. הוא מסביר שהוא לא האיש: הוא כבד פה וכבד לשון, ומבקש שישלחו מישהו אחר. הבקשה נדחית. במקום להחליף אותו מוסיפים לו את אהרן אחיו. משה יביא את המילים, ואהרן ידבר אל העם. אפשר לקרוא לזה התאמה במקום העבודה.",
+    "source": "שמות ד, י–טז",
+    "url": "https://www.sefaria.org.il/Exodus.4.10-16"
+   },
+   "helped": "אהרן, שדיבר בשמו. אהרן וחור, שתמכו בידיים שלו כשהתעייף, ואבן אחת שישב עליה (שמות יז, יב).",
+   "complicated": "לא ברור מה בדיוק היה הקושי. רש״י הבין שמשה דיבר בכבדות ותרגם למילה צרפתית עתיקה שפירושה מגמגם. נכדו, הרשב״ם, התנגד לכך, והסביר שמשה פשוט לא היה בקי במצרית. גם אז היה מי שהתקשה לקבל נביא שמגמגם.",
+   "csrc": "https://www.sefaria.org.il/Rashbam_on_Exodus.4.10",
+   "quotes": [
+    {
+     "q": "קשה לך לדבר?",
+     "ctx": "",
+     "he": "לֹא אִישׁ דְּבָרִים אָנֹכִי... כִּי כְבַד פֶּה וּכְבַד לָשׁוֹן אָנֹכִי.",
+     "original": "",
+     "lang": "he",
+     "source": "שמות ד, י",
+     "url": "https://www.sefaria.org.il/Exodus.4.10",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "ממה חששת?",
+     "ctx": "זו הפעם השנייה שהוא שואל את זה.",
+     "he": "הֵן אֲנִי עֲרַל שְׂפָתַיִם, וְאֵיךְ יִשְׁמַע אֵלַי פַּרְעֹה?",
+     "original": "",
+     "lang": "he",
+     "source": "שמות ו, ל",
+     "url": "https://www.sefaria.org.il/Exodus.6.30",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "ביקשת עזרה?",
+     "ctx": "הבקשה התקבלה. שבעים זקנים הצטרפו אליו.",
+     "he": "לֹא אוּכַל אָנֹכִי לְבַדִּי לָשֵׂאת אֶת כָּל הָעָם הַזֶּה, כִּי כָבֵד מִמֶּנִּי.",
+     "original": "",
+     "lang": "he",
+     "source": "במדבר יא, יד",
+     "url": "https://www.sefaria.org.il/Numbers.11.14",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "ובסוף דיברת?",
+     "ctx": "שורת הפתיחה של הנאום האחרון שלו, ארבעים שנה אחרי הסנה.",
+     "he": "הַאֲזִינוּ הַשָּׁמַיִם וַאֲדַבֵּרָה, וְתִשְׁמַע הָאָרֶץ אִמְרֵי פִי.",
+     "original": "",
+     "lang": "he",
+     "source": "דברים לב, א",
+     "url": "https://www.sefaria.org.il/Deuteronomy.32.1",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "sheshet",
+   "name": "רב ששת",
+   "short": "רב ששת",
+   "line": "חכם עיוור שבא לראות את המלך, והיה הראשון שידע שהוא מגיע",
+   "years": "בבל, סביב המאות ה-3 וה-4",
+   "disability": "עיוור",
+   "film": "R",
+   "scene": {
+    "title": "השקט שלפני המלך",
+    "when": "רחוב בבבל, לפי מסכת ברכות",
+    "alt": "קהל שותק לאורך רחוב בעיר עתיקה. איש עם מקל עומד בראש מורם ומקשיב, והמלך מתקרב.",
+    "text": "כולם יוצאים לקבל את פני המלך, וגם רב ששת. אדם אחד לועג לו: כדים שלמים הולכים לנהר, לאן הולכים השבורים? עוברת חבורה רועשת, והאיש צועק שהמלך הגיע. לא, אומר רב ששת. עוברת עוד אחת. עדיין לא. ואז נהיה שקט, ורב ששת אומר: עכשיו. הוא ידע, כי גם לאליהו הנביא התגלה הקול אחרי הרעש, בקול דממה דקה.",
+    "source": "תלמוד בבלי, ברכות נח ע״א",
+    "url": "https://www.sefaria.org.il/Berakhot.58a.10"
+   },
+   "helped": "הזיכרון והחזרה. כל שלושים יום היה חוזר על כל מה שלמד (פסחים סח ע״ב).",
+   "complicated": "בגמרא הסיפור לא נגמר בפיוס. לפי שתי הגרסאות שמובאות בה, הלועג נענש קשה. בסרט שלנו עצרנו לפני כן, ונתנו לו להישאר ולהקשיב.",
+   "csrc": "https://www.sefaria.org.il/Berakhot.58a.12",
+   "quotes": [
+    {
+     "q": "מה אתה עונה למי ששואל בשביל מה באת?",
+     "ctx": "",
+     "he": "בוא וראה שאני יודע יותר ממך.",
+     "original": "תא חזי דידענא טפי מינך.",
+     "lang": "arc",
+     "source": "ברכות נח ע״א",
+     "url": "https://www.sefaria.org.il/Berakhot.58a.10",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "איך ידעת שהמלך מגיע?",
+     "ctx": "הוא מצטט את הסיפור על אליהו בהר חורב.",
+     "he": "מלכות הארץ היא כמו מלכות השמיים... ״ואחר האש קול דממה דקה״.",
+     "original": "דמלכותא דארעא כעין מלכותא דרקיעא... ״ואחר האש קול דממה דקה״.",
+     "lang": "arc",
+     "source": "ברכות נח ע״א",
+     "url": "https://www.sefaria.org.il/Berakhot.58a.11",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "מה דעתך על פלפולים?",
+     "ctx": "תשובה לרב עמרם, שהקשה עליו בוויכוח.",
+     "he": "אולי אתה מפומבדיתא, שם מעבירים פיל בקוף של מחט?",
+     "original": "דלמא מפומבדיתא את, דמעיילין פילא בקופא דמחטא.",
+     "lang": "arc",
+     "source": "בבא מציעא לח ע״ב",
+     "url": "https://www.sefaria.org.il/Bava_Metzia.38b.16",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "בשביל מי למדת?",
+     "ctx": "כך היה אומר לעצמו אחרי שחזר על הלימוד.",
+     "he": "שמחי נפשי, שמחי נפשי. בשבילך קראתי, בשבילך שניתי.",
+     "original": "חדאי נפשאי, חדאי נפשאי, לך קראי לך תנאי.",
+     "lang": "arc",
+     "source": "פסחים סח ע״ב",
+     "url": "https://www.sefaria.org.il/Pesachim.68b.13",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "young",
+   "name": "סטלה יאנג",
+   "short": "סטלה",
+   "line": "עיתונאית וקומיקאית שסירבה להיות השראה",
+   "years": "אוסטרליה, 1982–2014",
+   "disability": "עצמות שבירות (אוסטאוגנזיס אימפרפקטה), כיסא גלגלים",
+   "scene": {
+    "title": "הפרס שלא היה על מה לתת",
+    "when": "עיירה באוסטרליה, סביב 1997",
+    "alt": "נערה בכיסא גלגלים מול הטלוויזיה. בפתח הבית אישה מציגה להוריה מגן הוקרה ריק.",
+    "text": "סטלה בת 15. מישהו מהעיירה בא להוריה ומבקש להציע אותה לפרס על הישג קהילתי. ההורים מודים, ומעירים שיש בעיה אחת: סטלה לא עשתה שום הישג. היא הולכת לבית הספר, עובדת קצת במספרה של אמא ורואה הרבה טלוויזיה. שנים אחר כך היא סיפרה על זה לקהל ואמרה שהם צדקו.",
+    "url": "https://singjupost.com/im-not-your-inspiration-thank-you-very-much-stella-young-transcript/?singlepage=1",
+    "source": "הרצאת TEDxSydney, 2014"
+   },
+   "helped": "ההורים שלה, שהתייחסו אליה כמו לכל ילדה, וגם רמפות ומעליות. בגיל 14 כבר ערכה סקר נגישות של החנויות ברחוב הראשי.",
+   "complicated": "היא בחרה בביטוי בוטה, ״פורנו של השראה״, לתמונות ולסיסמאות שהרבה אנשים משתפים בכוונה טובה. לא כולם אהבו את זה.",
+   "csrc": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+   "quotes": [
+    {
+     "q": "מה הכי מגביל אותך?",
+     "ctx": "",
+     "he": "הדבר שהכי מגביל אותי בחיים, בפער גדול, הוא הסביבה הפיזית.",
+     "original": "By far the most disabling thing in my life is the physical environment.",
+     "lang": "en",
+     "source": "ABC אוסטרליה, 2012",
+     "url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "גישה חיובית לא עוזרת?",
+     "ctx": "היא כתבה על חיוך אל גרם מדרגות, בתקווה שיהפוך לרמפה.",
+     "he": "אני אופטימית מטבעי, אבל שום דבר מזה אף פעם לא עבד אצלי.",
+     "original": "I'm a natural optimist, but none of that has ever worked for me.",
+     "lang": "en",
+     "source": "ABC אוסטרליה, 2012",
+     "url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "מה דעתך על תמונות השראה ברשת?",
+     "ctx": "״זה״ הוא החיים עם מוגבלות.",
+     "he": "אי אפשר לסכם את זה בתמונה חמודה עם משפט מחמם לב.",
+     "original": "You can't sum it up in a cute picture with a heart-warming quote.",
+     "lang": "en",
+     "source": "ABC אוסטרליה, 2012",
+     "url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "מה חשוב לך שנדע על מוגבלות?",
+     "ctx": "מתוך הרצאה בסידני, חודשים לפני מותה.",
+     "he": "זה לא דבר רע, וזה לא הופך אותך ליוצא דופן.",
+     "original": "It's not a bad thing, and it doesn't make you exceptional.",
+     "lang": "en",
+     "source": "הרצאת TEDxSydney, 2014",
+     "url": "https://singjupost.com/im-not-your-inspiration-thank-you-very-much-stella-young-transcript/?singlepage=1",
+     "verified": "secondary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "heumann",
+   "name": "ג׳ודי יומן",
+   "short": "ג׳ודי",
+   "line": "הילדה שנחשבה סכנת שריפה, והאישה ששינתה את החוק",
+   "years": "ברוקלין, 1947–2023",
+   "disability": "פוליו בגיל שנה וחצי, כיסא גלגלים",
+   "film": "J",
+   "scene": {
+    "title": "עשרים ושישה ימים",
+    "when": "סן פרנסיסקו, אפריל 1977",
+    "alt": "משרד ממשלתי בלילה. מפגינים עם כיסאות גלגלים, קביים ומקלות לבנים ישנים, מנגנים ומסמנים ביניהם.",
+    "text": "יש חוק חדש נגד אפליה, אבל התקנות שלו מחכות לחתימה כמעט ארבע שנים. ג׳ודי יומן ועוד יותר ממאה אנשים נכנסים לבניין הממשלה ולא יוצאים. מנתקים להם את הטלפונים ואת המים החמים. הם נשארים 26 יום. התקנות נחתמות.",
+    "source": "The Power of 504, תמליל DREDF",
+    "url": "https://dredf.org/wp-content/uploads/2024/02/the_power_of_the_504_english_transcript.pdf"
+   },
+   "helped": "ההורים שלה, יהודים שברחו מגרמניה ואיבדו את הוריהם בשואה, ולכן לא שתקו. חברים שנשאו אותה במדרגות לבחינות. והשופטת קונסטנס בייקר מוטלי, שדחפה את מועצת החינוך לבדוק אותה שוב.",
+   "complicated": "גם אחרי הניצחונות הדרך לא נגמרה. ב-2016 סיפרה יומן שהסנאט האמריקאי עדיין לא אישר את אמנת האו״ם לזכויות אנשים עם מוגבלויות, שארצות הברית חתמה עליה ב-2009.",
+   "csrc": "https://www.ted.com/talks/judith_heumann_our_fight_for_disability_rights_and_why_we_re_not_done_yet/transcript",
+   "quotes": [
+    {
+     "q": "מה שאלו אותך כשרצית להיות מורה?",
+     "ctx": "רופאה ביקשה ממנה להראות איך היא הולכת לשירותים. זה היה חלק מהבחינה להוראה.",
+     "he": "אז שאלתי אותה: זו דרישה, שמורים יראו לתלמידים איך הולכים לשירותים? אם כן, אני יכולה.",
+     "original": "So I said to her, is it a requirement that teachers show their students how to go to the bathroom? If it is, I can do that.",
+     "lang": "en",
+     "source": "הרצאת TED, 2016",
+     "url": "https://www.ted.com/talks/judith_heumann_our_fight_for_disability_rights_and_why_we_re_not_done_yet/transcript",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "כמה אנשים צריך כדי לעצור אוטובוס?",
+     "ctx": "",
+     "he": "כמה אנשים צריך כדי לעצור אוטובוס בניו יורק, כשמסרבים להעלות אותך כי את בכיסא גלגלים? אחת.",
+     "original": "How many people does it take to stop a bus in New York City when they refuse to let you on because you're in a wheelchair? One.",
+     "lang": "en",
+     "source": "הרצאת TED, 2016",
+     "url": "https://www.ted.com/talks/judith_heumann_our_fight_for_disability_rights_and_why_we_re_not_done_yet/transcript",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "למה ההורים שלך לא ויתרו?",
+     "ctx": "",
+     "he": "הם הבינו שהם לא יכולים לשתוק כשדברים משתבשים בחיים שלי.",
+     "original": "They realized that they could not be silent as things were going wrong for me in my life.",
+     "lang": "en",
+     "source": "הרצאת TED, 2016",
+     "url": "https://www.ted.com/talks/judith_heumann_our_fight_for_disability_rights_and_why_we_re_not_done_yet/transcript",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "מה תגידי למי שאין לו מוגבלות?",
+     "ctx": "",
+     "he": "מוגבלות היא משפחה שאפשר להצטרף אליה בכל רגע בחיים.",
+     "original": "Disability is a family you can join at any point in your life.",
+     "lang": "en",
+     "source": "הרצאת TED, 2016",
+     "url": "https://www.ted.com/talks/judith_heumann_our_fight_for_disability_rights_and_why_we_re_not_done_yet/transcript",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "perlman",
+   "name": "יצחק פרלמן",
+   "short": "פרלמן",
+   "line": "כנר שבא לבמה כדי לנגן, לא כדי ללכת",
+   "years": "נולד בתל אביב, 1945",
+   "disability": "פוליו בגיל ארבע. קביים וקלנועית",
+   "scene": {
+    "title": "שלוש מזוודות וכינור",
+    "when": "שדה התעופה של טורונטו, מרץ 2014",
+    "alt": "אדם נוסע לבדו בקלנועית באולם נוסעים ריק, תיקים וכינור עליו. דייל מתרחק לכיוון השני.",
+    "text": "פרלמן נוחת בדרך לקונצרט צדקה. הוא הזמין ליווי מראש. הדייל מביא אותו עד המעלית ורוצה ללכת. פרלמן עם שלוש מזוודות, קביים וכינור שואל איך יעבור את המכס לבד. לפי פרלמן, הדייל ענה שהוא לא העוזר האישי שלו, והלך. פרלמן הניח את המזוודות על הברכיים ונסע. חברת התעופה התנצלה אחר כך.",
+    "url": "https://classicalfm.ca/ludwig-van/toronto/2014/04/01/itzhak-perlman-mistreated-at-torontos-pearson-airport",
+    "source": "Ludwig van Toronto, 2014"
+   },
+   "helped": "הוריו, חיים ושושנה, שמצאו לו טיפולים ומורה לכינור. אחר כך הקביים והקלנועית.",
+   "complicated": "בהשבעה של אובמה ב-2009 שמע הקהל הקלטה שהנגנים הכינו יומיים קודם, בגלל הקור. היו שלעגו. פרלמן אמר שלנגן בקור כזה היה נגמר באסון.",
+   "csrc": "https://www.cbsnews.com/news/inaugural-performance-was-recorded/",
+   "quotes": [
+    {
+     "q": "אנשים מסתכלים איך אתה עולה לבמה?",
+     "ctx": "",
+     "he": "אני לא הולך כל כך טוב, אבל אני לא על הבמה כדי ללכת.",
+     "original": "I can't walk very well, but I'm not onstage to do walking.",
+     "lang": "en",
+     "source": "NPR, 2015",
+     "url": "https://www.stlpr.org/post/itzhak-perlman-im-not-stage-walk-im-it-play",
+     "verified": "primary",
+     "n": 3
+    },
+    {
+     "q": "איך אנשים מתייחסים אליך?",
+     "ctx": "על עובדים בשדות תעופה שמדברים עם העוזר שלו במקום איתו.",
+     "he": "אני תמיד צריך להגיד בקול רם: ״אני כאן״.",
+     "original": "I always have to say, loudly, 'I'm right here.'",
+     "lang": "en",
+     "source": "Brain & Life, 2023",
+     "url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "מה קשה לך בנסיעות?",
+     "ctx": "על מיטות גבוהות מדי בבתי מלון.",
+     "he": "זה כמו לטפס על האוורסט רק כדי ללכת לישון.",
+     "original": "It's like climbing Mount Everest just to go to sleep.",
+     "lang": "en",
+     "source": "Brain & Life, 2023",
+     "url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "רצית להיות כמו כולם?",
+     "ctx": "על הילדות שלו.",
+     "he": "אף פעם לא חשבתי: ״אוי, הלוואי שיכולתי לרוץ כמו כולם״.",
+     "original": "I never thought, 'Oh my goodness, I wish I could run like everybody else.'",
+     "lang": "en",
+     "source": "Brain & Life, 2023",
+     "url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "verified": "primary",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "keller",
+   "name": "הלן קלר",
+   "short": "הלן קלר",
+   "line": "סופרת ופעילה, עם חוש הומור שפחות מכירים",
+   "years": "ארצות הברית, 1880–1968",
+   "disability": "עיוורת וחירשת מגיל 19 חודשים",
+   "scene": {
+    "title": "שאלות מהקהל",
+    "when": "תיאטרון וודוויל, תחילת שנות ה-20",
+    "alt": "שתי נשים על במת תיאטרון. אחת נוגעת בשפתיה של השנייה כדי להבין מה היא אומרת. בקהל מרימים ידיים.",
+    "text": "הלן קלר והמורה שלה, אן סאליבן, מופיעות בתיאטרון בידור. סאליבן מקריאה שאלות וקלר עונה. שואלים אותה איזה מס אנשים ישלמו ברצון. ״מס על מיליונרים,״ היא עונה. שואלים מהי פוליטיקה, והיא משיבה: האמנות להבטיח דבר אחד ולעשות דבר אחר. עיתון במיניאפוליס נתן להן את הציון הגבוה בערב, 95.",
+    "source": "AFB, A Comic Duo",
+    "url": "https://afb.org/about-afb/history/online-museums/anne-sullivan-miracle-worker/home-and-abroad/comic-duo"
+   },
+   "helped": "המורה אן סאליבן, שאייתה לה מילים לתוך כף היד וליוותה אותה כחמישים שנה. אחריה פולי תומסון.",
+   "complicated": "ב-1915 תמכה קלר ברופא שסירב לנתח תינוק עם מומים, והציעה שוועדת רופאים תחליט במקרים כאלה. גם מי שנלחם למען אנשים עם מוגבלות יכול לטעות בהם.",
+   "csrc": "https://www.sanger.hosting.nyu.edu/articles/keller/",
+   "quotes": [
+    {
+     "q": "את עוצמת עיניים כשאת ישנה?",
+     "ctx": "שאלה מהמופע. ייתכן שהתשובה נכתבה מראש.",
+     "he": "אני מניחה שכן, אבל אף פעם לא נשארתי ערה כדי לבדוק.",
+     "original": "I guess I do, but I never stayed awake to see.",
+     "lang": "en",
+     "source": "ארכיון AFB, תחילת שנות ה-20",
+     "url": "https://afb.org/about-afb/history/online-museums/anne-sullivan-miracle-worker/home-and-abroad/comic-duo",
+     "verified": "primary",
+     "n": 4
+    },
+    {
+     "q": "מה הכי מקשה על אנשים עיוורים?",
+     "ctx": "מתוך נאום בוושינגטון.",
+     "he": "אני אומרת לכם: הקושי העיקרי של העיוורים הוא לא העיוורון, אלא היחס של הרואים אליהם.",
+     "original": "I tell you, the chief handicap of the blind is not blindness, but the attitude of seeing people towards them.",
+     "lang": "en",
+     "source": "נאום, 1925 (ארכיון AFB)",
+     "url": "https://afb.org/about-afb/history/helen-keller/quotes/helen-keller-quotes-progress",
+     "verified": "primary",
+     "n": 3
+    },
+    {
+     "q": "איך למדת באוניברסיטה?",
+     "ctx": "המורה איית לה את ההרצאות לתוך כף היד.",
+     "he": "אני לא יכולה לרשום בזמן ההרצאות, כי הידיים שלי עסוקות בהקשבה.",
+     "original": "I cannot make notes during the lectures, because my hands are busy listening.",
+     "lang": "en",
+     "source": "The Story of My Life, 1903",
+     "url": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "איך את מכירה את העולם?",
+     "ctx": "",
+     "he": "היד שלי היא בשבילי מה שהשמיעה והראייה יחד הן בשבילכם.",
+     "original": "My hand is to me what your hearing and sight together are to you.",
+     "lang": "en",
+     "source": "The World I Live In, 1908",
+     "url": "https://gutenberg.org/files/27683/old/27683-h/27683-h.htm",
+     "verified": "primary",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "wonder",
+   "name": "סטיבי וונדר",
+   "short": "סטיבי וונדר",
+   "line": "מוזיקאי שעצר טקס שלם כדי לדבר על נגישות",
+   "years": "ארצות הברית, נולד ב-1950",
+   "disability": "עיוור מאז ימיו הראשונים",
+   "scene": {
+    "title": "המעטפה בברייל",
+    "when": "טקס הגראמי, פברואר 2016",
+    "alt": "ידיים קוראות כרטיס בברייל ליד מיקרופון, מול קהל שבו גם אנשים עם כיסא גלגלים וקביים.",
+    "text": "וונדר עולה להכריז על שיר השנה. שם הזוכה מודפס רק בברייל, והפעם הוא היחיד על הבמה שיכול לקרוא. הוא צוחק על הזמרים ועל הקהל שלא יודעים מה כתוב. אחר כך הוא מרצין, ואומר שצריך להנגיש הכול לכל אדם עם מוגבלות. רק אז הוא מקריא את השם: אד שירן.",
+    "url": "https://www.cbsnews.com/news/grammys-2016-stevie-wonder-calls-for-disability-rights",
+    "source": "CBS News, 2016"
+   },
+   "helped": "אמו, לולה מיי הארדוויי. בית הספר לעיוורים של מישיגן. מורה פרטי שחברת התקליטים מימנה לו בסיבובי ההופעות.",
+   "complicated": "שנים הסתובבה שמועה שהוא בעצם רואה. ב-2025, בהופעה בקרדיף, הוא ענה לה מהבמה ואמר שהוא עיוור.",
+   "csrc": "https://www.rollingstone.co.uk/music/stevie-wonder-has-the-perfect-response-to-wild-rumour-hes-not-really-blind-52017/",
+   "quotes": [
+    {
+     "q": "למה שחברות יטרחו להנגיש מוצרים?",
+     "ctx": "",
+     "he": "אם אתם רוצים לנצח, בואו ננצח כולם.",
+     "original": "If you want to win, let's all win.",
+     "lang": "en",
+     "source": "NPR, 2009",
+     "url": "https://laist.com/news/npr-news/some-technology-leaves-the-blind-behind",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "מה היית רוצה שישתנה?",
+     "ctx": "על אנשים עם מוגבלות. זה החצי הראשון של המשפט.",
+     "he": "לא צריך להיות מקום שאנחנו לא יכולים להגיע אליו…",
+     "original": "There should be nowhere that we can't go …",
+     "lang": "en",
+     "source": "ABILITY Magazine, 2015",
+     "url": "https://abilitymagazine.com/isnt-lovely-stevie-wonder/",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "איך הגיבו בבית לעיוורון שלך?",
+     "ctx": "",
+     "he": "הפריע לי שאמא שלי בכתה כל הזמן.",
+     "original": "It bothered me that my mother was crying all the time.",
+     "lang": "en",
+     "source": "מגזין O, 2004",
+     "url": "https://www.biography.com/musicians/stevie-wonder-blindness-vision-loss",
+     "verified": "secondary",
+     "n": 0
+    },
+    {
+     "q": "לא לראות זה קשה?",
+     "ctx": "וונדר עיוור מאז שהוא זוכר את עצמו.",
+     "he": "…בהחלט קשה יותר למי שראה ואז איבד את הראייה…",
+     "original": "… it's definitely more difficult for someone who has seen and then lost their sight …",
+     "lang": "en",
+     "source": "CNN, 2010",
+     "url": "https://transcripts.cnn.com/TRANSCRIPTS/1012/05/lkl.01.html",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "mullins",
+   "name": "איימי מולינס",
+   "short": "איימי",
+   "line": "אצנית ודוגמנית עם שנים-עשר זוגות רגליים",
+   "years": "ארצות הברית, נולדה ב-1976",
+   "disability": "שתי רגליה נקטעו מתחת לברך בגיל שנה. רגליים תותבות",
+   "scene": {
+    "title": "שתי דקות בלי מבוגרים",
+    "when": "מוזיאון ילדים. סיפרה על כך ב-2009",
+    "alt": "שולחן ארוך ועליו רגליים תותבות מכל הסוגים. ילדים נוגעים בהן ומצביעים, ואישה עם רגליים תותבות יושבת ביניהם.",
+    "text": "איימי מביאה למוזיאון תיק מלא ברגליים תותבות ומבקשת מהמבוגרים לחכות שתי דקות בחוץ. הילדים נכנסים לבד. אף אחד לא אומר להם לא להסתכל, והם נוגעים, מזיזים אצבעות ונשענים על רגל הריצה. היא שואלת איזה רגליים היו בונים לה כדי שתקפוץ מעל בית. קנגורו, הם מציעים. צפרדע. וילד אחד שואל למה לא לעוף.",
+    "url": "https://english-video.net/v/en/482",
+    "source": "הרצאת TED, 2009"
+   },
+   "helped": "ד״ר פיצוטילו, שהבטיח לה בילדותה מאה דולר אם תצליח לקרוע את רצועת התרגול. אחריו, אנשי מקצוע ואמנים שבנו לה רגליים.",
+   "complicated": "חוקרים ביקרו את הדרך שבה האופנה והתקשורת הפכו את הרגליים שלה למוצג נוצץ, עד שהאדם נדחק הצידה.",
+   "csrc": "https://repository.falmouth.ac.uk/147/1/Matthew%20barney%20CWS.doc.pdf",
+   "quotes": [
+    {
+     "q": "מה את חושבת כשאומרים לך שאת לא נראית מוגבלת?",
+     "ctx": "",
+     "he": "זה מדהים, כי אני לא מרגישה מוגבלת.",
+     "original": "Well, that's amazing, because I don't feel disabled.",
+     "lang": "en",
+     "source": "הרצאת TED, 2009",
+     "url": "https://english-video.net/v/en/482",
+     "verified": "secondary",
+     "n": 0
+    },
+    {
+     "q": "מה זה בעינייך קושי?",
+     "ctx": "",
+     "he": "קושי הוא פשוט שינוי שעוד לא הסתגלנו אליו.",
+     "original": "Adversity is just change that we haven't adapted ourselves to yet.",
+     "lang": "en",
+     "source": "הרצאת TEDMED, 2009",
+     "url": "https://singjupost.com/the-opportunity-of-adversity-aimee-mullins-full-transcript/",
+     "verified": "secondary",
+     "n": 2
+    },
+    {
+     "q": "איך היה לתרגל עם רצועות הגומי בילדות?",
+     "ctx": "",
+     "he": "שנאתי אותן, נתתי להן שמות.",
+     "original": "I hated them, had names for them.",
+     "lang": "en",
+     "source": "הרצאת TEDMED, 2009",
+     "url": "https://singjupost.com/the-opportunity-of-adversity-aimee-mullins-full-transcript/",
+     "verified": "secondary",
+     "n": 1
+    },
+    {
+     "q": "מי משלם על הרגליים שלך?",
+     "ctx": "לפי הביטוח, אף אחת מהן לא נחשבת הכרח רפואי.",
+     "he": "אף זוג מהרגליים שלי לא מכוסה בביטוח…",
+     "original": "Not one pair of my legs is covered by insurance …",
+     "lang": "en",
+     "source": "Gizmodo, 2009",
+     "url": "https://gizmodo.com/is-choosing-a-prosthesis-so-different-than-picking-a-pa-5401408",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "grandin",
+   "name": "טמפל גרנדין",
+   "short": "טמפל",
+   "line": "מדענית שחושבת בתמונות",
+   "years": "ארצות הברית, נולדה ב-1947",
+   "disability": "אוטיסטית",
+   "scene": {
+    "title": "מה רואה הפרה",
+    "when": "תחילת שנות ה-70",
+    "alt": "אישה עם כובע רחב כורעת במעבר של בקר ומביטה לאורכו. על הקרקע פסי אור וצל, ושרשרת תלויה על הקיר.",
+    "text": "למה הפרות הולכות ברוגע במעבר אחד ומסרבות להיכנס לאחר? טמפל גרנדין נכנסת למעבר, יורדת על הברכיים ומצלמת מהגובה של עיני פרה. בתמונות היא רואה את מה שמפחיד אותן: צללים וכתמי אור. אנשים סביבה חשבו שזה מטורף.",
+    "url": "https://www.grandin.com/inc/visual.thinking.html",
+    "source": "Thinking in Pictures"
+   },
+   "helped": "ויליאם קרלוק, המורה שלה למדעים. הוא עודד אותה לבנות את ״מכונת החיבוק״ שהרגיעה אותה, ולבדוק במדידות אם היא עובדת.",
+   "complicated": "פעילים אוטיסטים ביקרו את הדרך שבה דיברה על אוטיסטים שזקוקים לתמיכה רבה. ופעילים למען בעלי חיים שואלים איך מתיישבת חמלה עם תכנון של בתי מטבחיים.",
+   "csrc": "https://en.wikipedia.org/wiki/Temple_Grandin",
+   "quotes": [
+    {
+     "q": "איך את חושבת?",
+     "ctx": "היא חושבת בתמונות.",
+     "he": "מילים הן בשבילי כמו שפה שנייה.",
+     "original": "Words are like a second language to me.",
+     "lang": "en",
+     "source": "Thinking in Pictures",
+     "url": "https://www.grandin.com/inc/visual.thinking.html",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "מה עזר לך?",
+     "ctx": "על המורה שלה למדעים.",
+     "he": "אי אפשר בלי מורים שמלווים אותך.",
+     "original": "Mentors are just essential.",
+     "lang": "en",
+     "source": "הרצאת TED, 2010",
+     "url": "https://singjupost.com/?p=48004",
+     "verified": "secondary",
+     "n": 3
+    },
+    {
+     "q": "מה היה לך קשה?",
+     "ctx": "בהמשך היא כותבת שלא הבינה מה היא עושה לא נכון.",
+     "he": "ידעתי שאני לא משתלבת עם בני הכיתה בתיכון…",
+     "original": "I knew I did not fit in with my high school peers …",
+     "lang": "en",
+     "source": "Thinking in Pictures",
+     "url": "https://www.grandin.com/inc/visual.thinking.html",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "היית מוותרת על החשיבה בתמונות?",
+     "ctx": "היא כותבת שהיא מעריכה את היכולת הזאת.",
+     "he": "…לעולם לא הייתי רוצה לאבד אותה.",
+     "original": "… I would never want to lose it.",
+     "lang": "en",
+     "source": "Thinking in Pictures",
+     "url": "https://www.grandin.com/inc/visual.thinking.html",
+     "verified": "primary",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "kahlo",
+   "name": "פרידה קאלו",
+   "short": "פרידה",
+   "line": "ציירת שהגיעה לתערוכה שלה במיטה",
+   "years": "מקסיקו, 1907–1954",
+   "disability": "פוליו, תאונת אוטובוס וכאב כרוני",
+   "scene": {
+    "title": "המיטה שהגיעה לתערוכה",
+    "when": "מקסיקו סיטי, 13 באפריל 1953",
+    "alt": "מיטת אפיריון מקושטת בפרחים במרכז גלריה. אישה שוכבת בה, ואורחים רבים סביבה עם כוסות בידיים.",
+    "text": "התערוכה הראשונה של פרידה קאלו לבדה במקסיקו נפתחת הערב. היא יכולה לעמוד רק כעשר דקות, אז את המיטה שלה מעמידים במרכז הגלריה. היא מגיעה באמבולנס, שוכבת במיטה, וחברים ואמנים שרים ושותים סביבה. לפי המגזין TIME היו שם כמאתיים איש.",
+    "url": "https://www.thehistoryofart.org/frida-kahlo/last-years-and-death/",
+    "source": "The History of Art"
+   },
+   "helped": "אמה, שהזמינה לה כן ציור שמתאים למיטה, ומראה שהותקנה מעליה. כך ציירה את עצמה.",
+   "complicated": "היא הייתה קומוניסטית. בסוף חייה חזרה למפלגה וציירה את עצמה ליד דיוקן של סטלין.",
+   "csrc": "https://wsws.org/en/articles/2010/09/kah2-s11.html",
+   "quotes": [
+    {
+     "q": "את חולה?",
+     "ctx": "מיד אחר כך אמרה שהיא שמחה לחיות כל עוד היא יכולה לצייר.",
+     "he": "אני לא חולה. אני שבורה.",
+     "original": "I am not sick. I am broken.",
+     "lang": "en",
+     "source": "TIME, 1953",
+     "url": "https://time.com/archive/6620658/art-mexican-autobiography",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "על מה את מציירת?",
+     "ctx": "",
+     "he": "אף פעם לא ציירתי חלומות. ציירתי את המציאות שלי.",
+     "original": "I never painted dreams. I painted my own reality.",
+     "lang": "en",
+     "source": "TIME, 1953",
+     "url": "https://time.com/archive/6620658/art-mexican-autobiography",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "איך עוזרים לך כשאת לא יכולה לזוז?",
+     "ctx": "מכתב מגיל 20, כשהייתה במתקן גבס.",
+     "he": "…אני על שולחן עם גלגלים, כדי שיוכלו להוציא אותי לשמש…",
+     "original": "… estoy en una mesa con carretillas para que puedan sacarme al sol …",
+     "lang": "es",
+     "source": "מכתב, 1927",
+     "url": "https://artsandculture.google.com/asset/letter-from-frida-kahlo-to-alejandro-gómez-arias-july-15-1927/lwERLOnlNepPaA?hl=es",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "כמה זה כואב?",
+     "ctx": "מכתב אחרי ניתוח בגב. את המילה ״לאף אחד״ כתבה באנגלית, באמצע הספרדית.",
+     "he": "…את הכאבים האלה אני לא מאחלת לאף אחד.",
+     "original": "… los dolores no se los deseo a nobody.",
+     "lang": "es",
+     "source": "מכתב, 1946",
+     "url": "https://artsandculture.google.com/asset/letter-from-frida-kahlo-to-alejandro-gómez-arias-june-30-1946/IQFCUJl1dWm2WA?hl=es",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "beethoven",
+   "name": "לודוויג ואן בטהובן",
+   "short": "בטהובן",
+   "line": "מלחין שהסתיר שהוא מפסיק לשמוע",
+   "years": "גרמניה ואוסטריה, 1770–1827",
+   "disability": "איבד את השמיעה בהדרגה",
+   "scene": {
+    "title": "החליל ביער",
+    "when": "ליד וינה, 1802",
+    "alt": "שני גברים בשביל ביער. אחד מטה אוזן ומקשיב, והשני מביט בו בדאגה. רחוק מהם רועה מנגן בחליל.",
+    "text": "פרדיננד ריס, תלמיד צעיר, מטייל עם בטהובן ביער ושומע רועה מנגן בחליל. הוא מראה לבטהובן את הרועה. חצי שעה בטהובן מקשיב ולא שומע כלום. ריס אומר לו שגם הוא כבר לא שומע. זה לא היה נכון. בטהובן השתתק ונעשה קודר.",
+    "url": "https://www.gutenberg.org/cache/epub/43591/pg43591.txt",
+    "source": "ביוגרפיית תאייר, מפי ריס"
+   },
+   "helped": "מחברות שיחה. מ-1818 כתבו לו אורחים את דבריהם, והוא ענה בדרך כלל בקול.",
+   "complicated": "הוא נאבק שנים בבית המשפט באלמנת אחיו על המשמורת על אחיינו קרל, והרחיק את הילד מאמו.",
+   "csrc": "https://en.wikipedia.org/wiki/Karl_van_Beethoven",
+   "quotes": [
+    {
+     "q": "מה לא הצלחת לבקש מאנשים?",
+     "ctx": "במכתב לאחיו הוא מסביר שלא היה מסוגל להגיד את זה.",
+     "he": "…דברו חזק יותר, תצעקו, כי אני חירש…",
+     "original": "… sprecht lauter, schreyt, denn ich bin Taub …",
+     "lang": "de",
+     "source": "צוואת היילגנשטאט, 1802",
+     "url": "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "איך אתה מסתדר כשקשה לשמוע?",
+     "ctx": "",
+     "he": "…בתיאטרון אני חייב להישען ממש על התזמורת כדי להבין את השחקנים…",
+     "original": "… in the theatre I am obliged to lean close up against the orchestra in order to understand the actors …",
+     "lang": "en",
+     "source": "מכתב לפרנץ וגלר, 1801 (תרגום אנגלי מ-1866)",
+     "url": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+     "verified": "primary",
+     "n": 2
+    },
+    {
+     "q": "מה החזיק אותך ברגעים הקשים?",
+     "ctx": "הוא כתב זאת על תקופה של ייאוש עמוק.",
+     "he": "…רק היא, האמנות, עצרה אותי…",
+     "original": "… nur sie die Kunst, sie hielt mich zurück …",
+     "lang": "de",
+     "source": "צוואת היילגנשטאט, 1802",
+     "url": "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "איך אתה עובד?",
+     "ctx": "באותו מכתב שבו סיפר לידיד על השמיעה.",
+     "he": "עכשיו אני עובד הרבה פעמים על שלושה או ארבעה דברים בבת אחת.",
+     "original": "I am now often at work on three or four things at the same time.",
+     "lang": "en",
+     "source": "מכתב לפרנץ וגלר, 1801 (תרגום אנגלי מ-1866)",
+     "url": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+     "verified": "primary",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "reeve",
+   "name": "כריסטופר ריב",
+   "short": "ריב",
+   "line": "סופרמן בקולנוע, ואחר כך פעיל למען מחקר וביטוח",
+   "years": "ארצות הברית, 1952–2004",
+   "disability": "פגיעה בחוט השדרה מ-1995. כיסא גלגלים ומכונת הנשמה",
+   "scene": {
+    "title": "בליטה בדרך לבמה",
+    "when": "טקס האוסקר, מרץ 1996",
+    "alt": "אדם בכיסא ממונע עם צינור הנשמה, לבדו על במה גדולה. מולו קהל עצום עומד.",
+    "text": "עשרה חודשים אחרי התאונה ריב אמור להופיע בשידור חי. האקדמיה שומרת את זה בסוד, גם כדי שיוכל לבטל. מדאיגה אותו בליטה בדרך לבמה: היא עלולה לגרום לעווית, והמסך ייפתח כשהוא שמוט בכיסא. הכיסא עובר על בליטה. הוא מתכונן לעווית והיא לא באה. המסך עולה.",
+    "url": "https://www.denofgeek.com/?p=72373",
+    "source": "Den of Geek"
+   },
+   "helped": "אשתו דנה, צוות מטפלים, מכונת הנשמה וציוד. הוא אמר בעצמו שרוב האנשים במצבו לא מקבלים את זה.",
+   "complicated": "פעילים עם מוגבלות ביקרו אותו: הוא דיבר הרבה על ריפוי ומעט על זכויות ונגישות, והציג את המוגבלות כטרגדיה. אחרים ביקשו לדבר איתו במקום לתקוף.",
+   "csrc": "https://www.independentliving.org/docs3/brown96c.html",
+   "quotes": [
+    {
+     "q": "מה עוזר לך?",
+     "ctx": "הוא טען שהביטוח צריך לתת את זה גם לאחרים.",
+     "he": "אני בר מזל. יש לי צוות. יש לי ציוד.",
+     "original": "I'm privileged. I have a staff. I have the equipment.",
+     "lang": "en",
+     "source": "CNN, 2002",
+     "url": "https://transcripts.cnn.com/show/lklw/date/2002-02-23/segment/00",
+     "verified": "primary",
+     "n": 1
+    },
+    {
+     "q": "למה היה צריך לשנות את הבית?",
+     "ctx": "על שיפוץ שכלל מעלית.",
+     "he": "אחרת אני תקוע בשני חדרים.",
+     "original": "Otherwise, I'm stuck in two rooms.",
+     "lang": "en",
+     "source": "CNN, 2002",
+     "url": "https://transcripts.cnn.com/show/lklw/date/2002-02-23/segment/00",
+     "verified": "primary",
+     "n": 0
+    },
+    {
+     "q": "כמה אתה עצמאי ביום-יום?",
+     "ctx": "נאמר בחיוך, בסוף תשובה על גיל 50.",
+     "he": "אבל עדיין לא מרשים לי לרדת לבד עד תיבת הדואר.",
+     "original": "Although I'm still not allowed down to the mailbox by myself.",
+     "lang": "en",
+     "source": "New Mobility, 2002",
+     "url": "https://newmobility.com/the-missionary-reeve/",
+     "verified": "primary",
+     "n": 2
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "hard",
+   "q": "מה הכי מקשה עליכם?",
+   "answers": [
+    [
+     "young",
+     0
+    ],
+    [
+     "keller",
+     1
+    ],
+    [
+     "perlman",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "people",
+   "q": "איך אנשים מתייחסים אליכם?",
+   "answers": [
+    [
+     "heumann",
+     0
+    ],
+    [
+     "perlman",
+     1
+    ],
+    [
+     "mullins",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "help",
+   "q": "מה עוזר לכם?",
+   "answers": [
+    [
+     "grandin",
+     1
+    ],
+    [
+     "moses",
+     2
+    ],
+    [
+     "reeve",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "way",
+   "q": "איך עושים את זה אחרת?",
+   "answers": [
+    [
+     "sheshet",
+     1
+    ],
+    [
+     "keller",
+     2
+    ],
+    [
+     "grandin",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "answer",
+   "q": "מה עונים למי שמזלזל?",
+   "answers": [
+    [
+     "sheshet",
+     0
+    ],
+    [
+     "heumann",
+     1
+    ],
+    [
+     "wonder",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "like",
+   "q": "רציתם להיות כמו כולם?",
+   "answers": [
+    [
+     "perlman",
+     3
+    ],
+    [
+     "grandin",
+     3
+    ],
+    [
+     "young",
+     3
+    ]
+   ]
+  }
+ ],
+ "about_sources": [
+  [
+   "הסיפור על הקונצרט של פרלמן בשלושה מיתרים",
+   "https://www.snopes.com/music/artists/perlman.htm"
+  ],
+  [
+   "״אני המוזה של עצמי״, שמיוחס לפרידה קאלו",
+   "https://www.thehistoryofart.org/frida-kahlo/quotes/"
+  ],
+  [
+   "״שונה, לא פחות״, שמיוחס לטמפל גרנדין",
+   "https://www.edpost.com/stories/students-with-autism-are-different-not-less-and-other-lessons-from-temple-grandin"
+  ]
+ ]
+}

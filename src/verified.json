@@ -1,0 +1,703 @@
+{
+ "figures": [
+  {
+   "id": "mullins",
+   "name_en": "Aimee Mullins",
+   "name_he": "איימי מולינס",
+   "born": "1976-07-20",
+   "died": null,
+   "disability_he": "נולדה בלי עצמות השוקית (פיבולה) בשתי הרגליים. שתי רגליה נקטעו מתחת לברך כשהייתה בת שנה, והיא הולכת עם רגליים תותבות.",
+   "known_for_he": "אצנית וקופצת לרוחק במשחקים הפראלימפיים באטלנטה 1996, דוגמנית, שחקנית ומרצה.",
+   "helped_by_he": "ד\"ר פיצוטילו, הרופא שליווה אותה בילדותה בבית חולים בדלאוור: הבטיח לה מאה דולר אם תצליח לקרוע את רצועת התרגול, וכך עזר לה להתמיד בתרגילים ששנאה. בהמשך, אנשי מקצוע ואמנים שבנו לה רגליים שונות.",
+   "complicated_he": "חוקרים ביקרו את הדרך שבה התקשורת והאופנה הפכו את הרגליים שלה לאובייקט זוהר ומושך, כך שהאדם עצמו נדחק הצידה. והיא עצמה ציינה שהביטוח לא מממן אף זוג מהרגליים שלה.",
+   "complicated_source_url": "https://repository.falmouth.ac.uk/147/1/Matthew%20barney%20CWS.doc.pdf",
+   "scene": {
+    "title_he": "שתי דקות בלי מבוגרים",
+    "date": "לא ידוע; סופר בהרצאה מפברואר 2009",
+    "place": "A children's museum (not named in the talk)",
+    "text_en": "Aimee Mullins brought a bag of prosthetic legs to a children's museum, to meet about 300 children aged six to eight. She asked the adults to let the children in alone for two minutes, without anyone telling them not to stare. The children crowded round the table, poked the legs, wiggled the toes and tried leaning on the sprinting leg. She then asked what legs they would build her so she could jump over a house. They called out a kangaroo, a frog and cartoon heroes, and one eight-year-old asked why she would not want to fly as well.",
+    "source_title": "Aimee Mullins, 'My 12 pairs of legs', TED2009 (transcript mirror)",
+    "source_url": "https://english-video.net/v/en/482",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "Well, that's amazing, because I don't feel disabled.",
+     "language": "en",
+     "hebrew": "זה מדהים, כי אני לא מרגישה מוגבלת.",
+     "answers_question_he": "מה את חושבת כשאומרים לך שאת לא נראית מוגבלת?",
+     "source_title": "'My 12 pairs of legs', TED2009 (transcript mirror)",
+     "source_url": "https://english-video.net/v/en/482",
+     "year": 2009,
+     "verified": "secondary",
+     "note": "She is recounting what she thought when people told her she did not look disabled. Transcript read on a third-party site; TED's own transcript text did not load in the research tool. Check against the TED player before publication."
+    },
+    {
+     "text_original": "I hated them, had names for them.",
+     "language": "en",
+     "hebrew": "שנאתי אותן, נתתי להן שמות.",
+     "answers_question_he": "מה היה לך קשה בילדות?",
+     "source_title": "'The opportunity of adversity', TEDMED 2009 (transcript mirror)",
+     "source_url": "https://singjupost.com/the-opportunity-of-adversity-aimee-mullins-full-transcript/",
+     "year": 2009,
+     "verified": "secondary",
+     "note": "'Them' = the elastic bands in childhood physiotherapy. Excerpt from a longer sentence. Transcript read on a third-party site; TED's own transcript text did not load in the research tool. Check against the TED player before publication."
+    },
+    {
+     "text_original": "Adversity is just change that we haven't adapted ourselves to yet.",
+     "language": "en",
+     "hebrew": "קושי הוא פשוט שינוי שעוד לא הסתגלנו אליו.",
+     "answers_question_he": "מה זה בעינייך קושי?",
+     "source_title": "'The opportunity of adversity', TEDMED 2009 (transcript mirror)",
+     "source_url": "https://singjupost.com/the-opportunity-of-adversity-aimee-mullins-full-transcript/",
+     "year": 2009,
+     "verified": "secondary",
+     "note": "Transcript read on a third-party site; TED's own transcript text did not load in the research tool. Check against the TED player before publication."
+    },
+    {
+     "text_original": "Not one pair of my legs is covered by insurance …",
+     "language": "en",
+     "hebrew": "אף זוג מהרגליים שלי לא מכוסה בביטוח…",
+     "answers_question_he": "מי משלם על הרגליים שלך?",
+     "source_title": "Aimee Mullins, 'Is Choosing a Prosthesis So Different than Picking a Pair of Glasses?', Gizmodo",
+     "source_url": "https://gizmodo.com/is-choosing-a-prosthesis-so-different-than-picking-a-pa-5401408",
+     "year": 2009,
+     "verified": "primary",
+     "note": "First half of the sentence; the second half says none is considered medically necessary."
+    }
+   ]
+  },
+  {
+   "id": "grandin",
+   "name_en": "Temple Grandin",
+   "name_he": "טמפל גרנדין",
+   "born": "1947-08-29",
+   "died": null,
+   "disability_he": "אוטיסטית. בילדותה אובחנה בטעות כבעלת \"נזק מוחי\", ואבחנה רשמית של אוטיזם קיבלה רק כבוגרת. חושבת בעיקר בתמונות ורגישה מאוד לקולות ולמגע.",
+   "known_for_he": "מדענית של בעלי חיים, פרופסור באוניברסיטת קולורדו סטייט, מתכננת מתקנים לטיפול בבקר וסופרת.",
+   "helped_by_he": "ויליאם קרלוק, המורה שלה למדעים: עודד אותה לבנות את \"מכונת החיבוק\" שהרגיעה אותה ולבדוק את השפעתה בכלים מדעיים.",
+   "complicated_he": "אוטיסטים ופעילי זכויות מתחו ביקורת על הדרך שבה דיברה על אוטיסטים שאינם מדברים או שזקוקים לתמיכה רבה. פעילים למען בעלי חיים שואלים איך מתיישבת חמלה לבעלי חיים עם תכנון בתי מטבחיים. במשך שנים גם העלתה בפומבי השערות על קשר בין חיסונים לאוטיזם, קשר שהמחקר הפריך.",
+   "complicated_source_url": "https://en.wikipedia.org/wiki/Temple_Grandin",
+   "scene": {
+    "title_he": "לראות מה שהפרה רואה",
+    "date": "תחילת שנות ה-70",
+    "place": "Cattle chutes, early in her career (she began her career in Arizona, USA)",
+    "text_en": "At the start of her career Temple Grandin wanted to know why cattle walked calmly through one chute and refused another. She got down inside the chutes, knelt, and took photographs from the height of a cow's eyes. She used black-and-white film, because scientists then believed cattle could not see colour. The pictures showed her what frightened the animals: shadows and bright patches of sunlight. People around her thought it was a crazy thing to do.",
+    "source_title": "Temple Grandin, 'Thinking in Pictures', ch. 1 (with 2006 updates), author's website; 'People thought that was crazy' and 'early 70s' from her TED2010 talk (https://singjupost.com/?p=48004)",
+    "source_url": "https://www.grandin.com/inc/visual.thinking.html",
+    "verified": "primary"
+   },
+   "quotes": [
+    {
+     "text_original": "Words are like a second language to me.",
+     "language": "en",
+     "hebrew": "מילים הן בשבילי כמו שפה שנייה.",
+     "answers_question_he": "איך את חושבת?",
+     "source_title": "Temple Grandin, 'Thinking in Pictures', ch. 1 (with 2006 updates), author's website",
+     "source_url": "https://www.grandin.com/inc/visual.thinking.html",
+     "year": 1995,
+     "verified": "primary"
+    },
+    {
+     "text_original": "I knew I did not fit in with my high school peers …",
+     "language": "en",
+     "hebrew": "ידעתי שאני לא משתלבת עם בני הכיתה שלי בתיכון…",
+     "answers_question_he": "מה היה לך קשה?",
+     "source_title": "Temple Grandin, 'Thinking in Pictures', ch. 1 (with 2006 updates), author's website",
+     "source_url": "https://www.grandin.com/inc/visual.thinking.html",
+     "year": 1995,
+     "verified": "primary",
+     "note": "The sentence goes on to say she could not work out what she was doing wrong."
+    },
+    {
+     "text_original": "… I would never want to lose it.",
+     "language": "en",
+     "hebrew": "…לעולם לא הייתי רוצה לאבד את זה.",
+     "answers_question_he": "היית מוותרת על החשיבה בתמונות?",
+     "source_title": "Temple Grandin, 'Thinking in Pictures', ch. 1 (with 2006 updates), author's website",
+     "source_url": "https://www.grandin.com/inc/visual.thinking.html",
+     "year": 1995,
+     "verified": "primary",
+     "note": "'It' = her ability to think visually; the first half of the sentence says she values it. Must be shown with that context."
+    },
+    {
+     "text_original": "Mentors are just essential.",
+     "language": "en",
+     "hebrew": "מורים שמלווים אותך הם פשוט הכרחיים.",
+     "answers_question_he": "מה עזר לך?",
+     "source_title": "'The world needs all kinds of minds', TED2010 (transcript mirror)",
+     "source_url": "https://singjupost.com/?p=48004",
+     "year": 2010,
+     "verified": "secondary",
+     "note": "Said about her science teacher. Transcript read on a third-party site; TED's own transcript text did not load in the research tool. Check against the TED player before publication."
+    }
+   ]
+  },
+  {
+   "id": "young",
+   "name_en": "Stella Young",
+   "name_he": "סטלה יאנג",
+   "born": "1982-02-24",
+   "died": "2014-12-06",
+   "disability_he": "אוסטאוגנזיס אימפרפקטה (עצמות שבירות). השתמשה בכיסא גלגלים רוב חייה.",
+   "known_for_he": "עיתונאית, קומיקאית ופעילת זכויות אוסטרלית. ערכה את Ramp Up, אתר המוגבלות של רשת ABC, והפיצה ברבים את הביטוי \"פורנו של השראה\".",
+   "helped_by_he": "ההורים שלה, שהתייחסו אליה כאל ילדה רגילה, ורמפות ומעליות: היא אמרה שהסביבה הפיזית מגבילה אותה יותר מכול. כבר בגיל 14 ערכה סקר נגישות של העסקים ברחוב הראשי בעיירה שלה.",
+   "complicated_he": "בחרה בכוונה בביטוי בוטה, \"פורנו של השראה\", ויצאה נגד תמונות וסיסמאות שרבים אוהבים ומשתפים בכוונה טובה.",
+   "complicated_source_url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+   "scene": {
+    "title_he": "הפרס שלא הגיע",
+    "date": "סביב 1997, כשהייתה בת 15",
+    "place": "A small town in Victoria, Australia (she grew up in Stawell)",
+    "text_en": "When Stella Young was fifteen, someone from her town came to her parents and wanted to nominate her for a community achievement award. Her parents answered politely that there was one obvious problem: she had not actually achieved anything. She went to school, got good marks, had a quiet after-school job in her mother's hair salon and watched a lot of television. Looking back, she said her parents were right. She was doing nothing unusual, unless you counted her disability.",
+    "source_title": "Stella Young, 'I'm not your inspiration, thank you very much', TEDxSydney 2014 (transcript mirror)",
+    "source_url": "https://singjupost.com/im-not-your-inspiration-thank-you-very-much-stella-young-transcript/?singlepage=1",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "By far the most disabling thing in my life is the physical environment.",
+     "language": "en",
+     "hebrew": "הדבר שהכי מגביל אותי בחיים, בפער גדול, הוא הסביבה הפיזית.",
+     "answers_question_he": "מה הכי מגביל אותך?",
+     "source_title": "Stella Young, 'We're not here for your inspiration', ABC (Australia), 3 July 2012",
+     "source_url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "year": 2012,
+     "verified": "primary"
+    },
+    {
+     "text_original": "I'm a natural optimist, but none of that has ever worked for me.",
+     "language": "en",
+     "hebrew": "אני אופטימית מטבעי, אבל שום דבר מזה אף פעם לא עבד אצלי.",
+     "answers_question_he": "גישה חיובית לא עוזרת?",
+     "source_title": "Stella Young, 'We're not here for your inspiration', ABC (Australia), 3 July 2012",
+     "source_url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "year": 2012,
+     "verified": "primary",
+     "note": "'That' = smiling at an inaccessible entrance in the hope it becomes a ramp."
+    },
+    {
+     "text_original": "You can't sum it up in a cute picture with a heart-warming quote.",
+     "language": "en",
+     "hebrew": "אי אפשר לסכם את זה בתמונה חמודה עם משפט מחמם לב.",
+     "answers_question_he": "מה דעתך על תמונות השראה ברשת?",
+     "source_title": "Stella Young, 'We're not here for your inspiration', ABC (Australia), 3 July 2012",
+     "source_url": "https://www.abc.net.au/news/2012-07-03/young-inspiration-porn/4107006",
+     "year": 2012,
+     "verified": "primary",
+     "note": "'It' = disability, which she calls complex in the preceding sentence."
+    },
+    {
+     "text_original": "It's not a bad thing, and it doesn't make you exceptional.",
+     "language": "en",
+     "hebrew": "זה לא דבר רע, וזה לא הופך אותך ליוצא דופן.",
+     "answers_question_he": "מה חשוב לך שנדע על מוגבלות?",
+     "source_title": "'I'm not your inspiration, thank you very much', TEDxSydney 2014 (transcript mirror)",
+     "source_url": "https://singjupost.com/im-not-your-inspiration-thank-you-very-much-stella-young-transcript/?singlepage=1",
+     "year": 2014,
+     "verified": "secondary",
+     "note": "'It' = disability. Transcript read on a third-party site; TED's own transcript text did not load in the research tool. Check against the TED player before publication."
+    }
+   ]
+  },
+  {
+   "id": "wonder",
+   "name_en": "Stevie Wonder",
+   "name_he": "סטיבי וונדר",
+   "born": "1950-05-13",
+   "died": null,
+   "disability_he": "עיוור מאז ימיו הראשונים. נולד פג, והרשתיות נפגעו (רטינופתיה של פגות).",
+   "known_for_he": "זמר, מלחין ונגן, זוכה 25 פרסי גראמי. שליח שלום של האו\"ם שפועל למען נגישות.",
+   "helped_by_he": "אמו, לולה מיי הארדוויי, שתמכה בתחילת דרכו. למד בבית הספר לעיוורים של מישיגן, וחברת התקליטים מוטאון מימנה לו מורה פרטי בזמן סיבובי ההופעות. הוא קורא ברייל.",
+   "complicated_he": "שנים נפוצה שמועה שהוא בעצם רואה. ביולי 2025, בהופעה בקרדיף, הוא התייחס אליה מהבמה ואמר שהוא עיוור.",
+   "complicated_source_url": "https://www.rollingstone.co.uk/music/stevie-wonder-has-the-perfect-response-to-wild-rumour-hes-not-really-blind-52017/",
+   "scene": {
+    "title_he": "המעטפה בברייל",
+    "date": "15 בפברואר 2016",
+    "place": "The 58th Grammy Awards ceremony, USA",
+    "text_en": "Stevie Wonder came on stage with the group Pentatonix to announce Song of the Year. The winner's name was printed only in braille, so for once he was the only person there who could read it. He teased the singers and the audience about not being able to read the card. Then he turned serious and said that everything should be made accessible to every person with a disability. Only after that did he read out the winner, Ed Sheeran.",
+    "source_title": "CBS News, 'Grammys 2016: Stevie Wonder calls for disability rights'",
+    "source_url": "https://www.cbsnews.com/news/grammys-2016-stevie-wonder-calls-for-disability-rights",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "It bothered me that my mother was crying all the time.",
+     "language": "en",
+     "hebrew": "הפריע לי שאמא שלי בכתה כל הזמן.",
+     "answers_question_he": "איך הגיבו בבית לעיוורון שלך?",
+     "source_title": "O, The Oprah Magazine interview (May 2004), as quoted by Biography.com",
+     "source_url": "https://www.biography.com/musicians/stevie-wonder-blindness-vision-loss",
+     "year": 2004,
+     "verified": "secondary",
+     "note": "Oprah.com refused access, so the original page was not opened."
+    },
+    {
+     "text_original": "There should be nowhere that we can't go …",
+     "language": "en",
+     "hebrew": "לא צריך להיות מקום שאנחנו לא יכולים להגיע אליו…",
+     "answers_question_he": "מה היית רוצה שישתנה?",
+     "source_title": "ABILITY Magazine, interview by Chet Cooper and Lia Martirosyan, Feb 2015",
+     "source_url": "https://abilitymagazine.com/isnt-lovely-stevie-wonder/",
+     "year": 2015,
+     "verified": "primary",
+     "note": "First half of the sentence; the second half says the same about things 'we' can do."
+    },
+    {
+     "text_original": "If you want to win, let's all win.",
+     "language": "en",
+     "hebrew": "אם אתם רוצים לנצח, בואו ננצח כולם.",
+     "answers_question_he": "למה שחברות יטרחו להנגיש מוצרים?",
+     "source_title": "NPR, 'Some Technology Leaves The Blind Behind', 30 Jan 2009 (republished by LAist)",
+     "source_url": "https://laist.com/news/npr-news/some-technology-leaves-the-blind-behind",
+     "year": 2009,
+     "verified": "primary"
+    },
+    {
+     "text_original": "… it's definitely more difficult for someone who has seen and then lost their sight …",
+     "language": "en",
+     "hebrew": "…בהחלט קשה יותר למי שראה ואז איבד את הראייה…",
+     "answers_question_he": "לא לראות זה קשה?",
+     "source_title": "CNN, Larry King Live, 5 Dec 2010 (rush transcript)",
+     "source_url": "https://transcripts.cnn.com/TRANSCRIPTS/1012/05/lkl.01.html",
+     "year": 2010,
+     "verified": "primary",
+     "note": "Reply to a question on whether being born without sight is a handicap. Excerpt."
+    }
+   ]
+  },
+  {
+   "id": "kahlo",
+   "name_en": "Frida Kahlo",
+   "name_he": "פרידה קאלו",
+   "born": "1907-07-06",
+   "died": "1954-07-13",
+   "disability_he": "חלתה בפוליו בגיל שש, ורגלה הימנית נשארה דקה וקצרה יותר. בגיל 18 נפצעה קשה בתאונת אוטובוס וחיה מאז עם כאב כרוני, ניתוחים ומחוכי גבס ופלדה. באוגוסט 1953 נקטעה רגלה הימנית מתחת לברך.",
+   "known_for_he": "ציירת מקסיקנית, נודעת בעיקר בדיוקנאות העצמיים שלה.",
+   "helped_by_he": "אמה, שהזמינה לה כן ציור מיוחד כדי שתוכל לצייר במיטה, ומראה שהותקנה מעל המיטה. בשנותיה האחרונות טיפל בה המנתח חואן פאריל, והיא הקדישה לו ציור.",
+   "complicated_he": "הייתה קומוניסטית: אירחה את טרוצקי כשנמלט לגלות, ובסוף חייה הצטרפה שוב למפלגה וציירה את עצמה לצד דיוקן של סטלין.",
+   "complicated_source_url": "https://wsws.org/en/articles/2010/09/kah2-s11.html",
+   "scene": {
+    "title_he": "המיטה שהגיעה לתערוכה",
+    "date": "13 באפריל 1953",
+    "place": "Galería de Arte Contemporáneo, Mexico City",
+    "text_en": "The photographer Lola Álvarez Bravo put on a show of Frida Kahlo's paintings, her only solo exhibition in Mexico during her lifetime. By then Kahlo could stand for only about ten minutes at a time. She came to the opening by ambulance and took part lying in a bed set up in the gallery. Friends, artists and critics, about two hundred people according to TIME, gathered for singing and drinks. Four months later her right leg was amputated below the knee.",
+    "source_title": "The History of Art, 'Last years and death' (citing Museo Frida Kahlo and INBAL); attendance and health from TIME, 27 Apr 1953 (https://time.com/archive/6620658/art-mexican-autobiography)",
+    "source_url": "https://www.thehistoryofart.org/frida-kahlo/last-years-and-death/",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "I am not sick. I am broken.",
+     "language": "en",
+     "hebrew": "אני לא חולה. אני שבורה.",
+     "answers_question_he": "את חולה?",
+     "source_title": "TIME, 'Mexican Autobiography', 27 April 1953",
+     "source_url": "https://time.com/archive/6620658/art-mexican-autobiography",
+     "year": 1953,
+     "verified": "primary",
+     "note": "In TIME she goes straight on to say she is happy to be alive as long as she can paint; keep that context. TIME printed it only in English and does not say which language she spoke, so this may be a translation."
+    },
+    {
+     "text_original": "I never painted dreams. I painted my own reality.",
+     "language": "en",
+     "hebrew": "אף פעם לא ציירתי חלומות. ציירתי את המציאות שלי.",
+     "answers_question_he": "על מה את מציירת?",
+     "source_title": "TIME, 'Mexican Autobiography', 27 April 1953",
+     "source_url": "https://time.com/archive/6620658/art-mexican-autobiography",
+     "year": 1953,
+     "verified": "primary",
+     "note": "TIME printed it only in English and does not say which language she spoke, so this may be a translation."
+    },
+    {
+     "text_original": "… estoy en una mesa con carretillas para que puedan sacarme al sol …",
+     "language": "es",
+     "hebrew": "…אני על שולחן עם גלגלים, כדי שיוכלו להוציא אותי לשמש…",
+     "answers_question_he": "איך עוזרים לך כשאת לא יכולה לזוז?",
+     "source_title": "Letter to Alejandro Gómez Arias, 15 July 1927, Museo Dolores Olmedo / Google Arts & Culture",
+     "source_url": "https://artsandculture.google.com/asset/letter-from-frida-kahlo-to-alejandro-gómez-arias-july-15-1927/lwERLOnlNepPaA?hl=es",
+     "year": 1927,
+     "verified": "primary",
+     "note": "She was in a plaster apparatus and had not moved for over a month. Excerpt."
+    },
+    {
+     "text_original": "… los dolores no se los deseo a nobody.",
+     "language": "es (mixed with English)",
+     "hebrew": "…את הכאבים האלה אני לא מאחלת לאף אחד.",
+     "answers_question_he": "כמה זה כואב?",
+     "source_title": "Letter to Alejandro Gómez Arias, 30 June 1946, Museo Dolores Olmedo / Google Arts & Culture",
+     "source_url": "https://artsandculture.google.com/asset/letter-from-frida-kahlo-to-alejandro-gómez-arias-june-30-1946/IQFCUJl1dWm2WA?hl=es",
+     "year": 1946,
+     "verified": "primary",
+     "note": "On the first two weeks after spinal surgery in New York. She mixed English into the Spanish herself. Excerpt."
+    }
+   ]
+  },
+  {
+   "id": "reeve",
+   "name_en": "Christopher Reeve",
+   "name_he": "כריסטופר ריב",
+   "born": "1952-09-25",
+   "died": "2004-10-10",
+   "disability_he": "פגיעה בחוט השדרה בצוואר מנפילה מסוס ב-27 במאי 1995. היה משותק מהצוואר ומטה, והשתמש בכיסא גלגלים ובמכונת הנשמה.",
+   "known_for_he": "שחקן שגילם את סופרמן, במאי וסופר, ופעיל למען מחקר בפגיעות חוט שדרה ולמען כיסוי ביטוחי.",
+   "helped_by_he": "אשתו דנה, צוות מטפלים קבוע, מכונת הנשמה וציוד. הוא אמר בעצמו שרוב האנשים במצבו לא מקבלים את כל זה.",
+   "complicated_he": "פעילים וחוקרים עם מוגבלות, בהם פול לונגמור וקרול גיל, ביקרו אותו ב-1996: הוא דיבר בעיקר על ריפוי, הציג מוגבלות כטרגדיה ומיעט לדבר על זכויות ונגישות. אחרים מהם קראו לפתוח איתו בשיחה.",
+   "complicated_source_url": "https://www.independentliving.org/docs3/brown96c.html",
+   "scene": {
+    "title_he": "בליטה בדרך לבמה",
+    "date": "25 במרץ 1996",
+    "place": "Dorothy Chandler Pavilion, Los Angeles",
+    "text_en": "Ten months after his accident Christopher Reeve was due to appear live at the Academy Awards. The Academy kept it secret, partly so that he could pull out if his body did not cooperate. What worried him was a bump on the way to the stage: it could set off a spasm and leave him slumped when the curtain rose. His chair did hit a bump in a doorway. He braced himself, no spasm came, and the curtain went up.",
+    "source_title": "Den of Geek, 'When Christopher Reeve Surprised the World at the Oscars' (drawing on his book 'Still Me' and Premiere magazine)",
+    "source_url": "https://www.denofgeek.com/?p=72373",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "Otherwise, I'm stuck in two rooms.",
+     "language": "en",
+     "hebrew": "אחרת אני תקוע בשני חדרים.",
+     "answers_question_he": "מה צריך לשנות בבית?",
+     "source_title": "CNN, Larry King Weekend, rebroadcast 23 Feb 2002 (segment from the 1996 interview)",
+     "source_url": "https://transcripts.cnn.com/show/lklw/date/2002-02-23/segment/00",
+     "year": 1996,
+     "verified": "primary",
+     "note": "On why the house had to be remodelled, including a lift."
+    },
+    {
+     "text_original": "I'm privileged. I have a staff. I have the equipment.",
+     "language": "en",
+     "hebrew": "אני בר מזל. יש לי צוות. יש לי ציוד.",
+     "answers_question_he": "מה עוזר לך?",
+     "source_title": "CNN, Larry King Weekend, 23 Feb 2002",
+     "source_url": "https://transcripts.cnn.com/show/lklw/date/2002-02-23/segment/00",
+     "year": 2002,
+     "verified": "primary",
+     "note": "He was arguing that insurance should give others the same. Broadcast was a repeat; original date of this segment not stated."
+    },
+    {
+     "text_original": "Although I'm still not allowed down to the mailbox by myself.",
+     "language": "en",
+     "hebrew": "אבל עדיין לא מרשים לי לרדת לבד עד לתיבת הדואר.",
+     "answers_question_he": "כמה אתה עצמאי ביום-יום?",
+     "source_title": "New Mobility, 'The Missionary Reeve', interview by Tim Gilmer, 1 Nov 2002",
+     "source_url": "https://newmobility.com/the-missionary-reeve/",
+     "year": 2002,
+     "verified": "primary",
+     "note": "Said with humour, closing an answer about turning 50."
+    },
+    {
+     "text_original": "You drive toward cure …",
+     "language": "en",
+     "hebrew": "אתה חותר לקראת ריפוי…",
+     "answers_question_he": "אתה רוצה שירפאו אותך?",
+     "source_title": "New Mobility, 'The Missionary Reeve', interview by Tim Gilmer, 1 Nov 2002",
+     "source_url": "https://newmobility.com/the-missionary-reeve/",
+     "year": 2002,
+     "verified": "primary",
+     "note": "Excerpt; he goes on to compare the effort to the moon landing programme. Pair with the disability-community criticism."
+    }
+   ]
+  },
+  {
+   "id": "beethoven",
+   "name_en": "Ludwig van Beethoven",
+   "name_he": "לודוויג ואן בטהובן",
+   "born": "1770-12-17 (הוטבל; יום הלידה עצמו אינו ידוע)",
+   "died": "1827-03-26",
+   "disability_he": "איבד את שמיעתו בהדרגה מסוף שנות העשרים לחייו, וסבל מצפצופים ומזמזום באוזניים. בשנותיו האחרונות היה חירש כמעט לגמרי.",
+   "known_for_he": "מלחין ופסנתרן.",
+   "helped_by_he": "מחברות שיחה: מ-1818 כתבו לו אורחים וידידים את דבריהם, והוא ענה בדרך כלל בקול.",
+   "complicated_he": "נאבק שנים בבית המשפט בגיסתו יוהנה על המשמורת על אחיינו קרל, והרחיק את הילד מאמו. ב-1826 ניסה קרל להתאבד.",
+   "complicated_source_url": "https://en.wikipedia.org/wiki/Karl_van_Beethoven",
+   "scene": {
+    "title_he": "החליל שלא נשמע",
+    "date": "1802",
+    "place": "Woods near Heiligenstadt, outside Vienna",
+    "text_en": "Ferdinand Ries, Beethoven's young pupil, often joined him on long walks in the countryside. On one of them Ries pointed out a shepherd in the woods playing a flute cut from an elder twig. For half an hour Beethoven could hear nothing. Ries told him that he could not hear it any more either, which was not true. Beethoven grew very quiet and gloomy. In October of that year he wrote to his brothers how it felt when someone beside him heard a distant flute and he did not.",
+    "source_title": "Thayer, 'The Life of Ludwig van Beethoven', vol. I, ch. XXII, quoting Ries (Project Gutenberg)",
+    "source_url": "https://www.gutenberg.org/cache/epub/43591/pg43591.txt",
+    "verified": "primary"
+   },
+   "quotes": [
+    {
+     "text_original": "… sprecht lauter, schreyt, denn ich bin Taub …",
+     "language": "de",
+     "hebrew": "…דברו חזק יותר, צעקו, כי אני חירש…",
+     "answers_question_he": "למה לא ביקשת שידברו חזק יותר?",
+     "source_title": "Heiligenstädter Testament, 6 Oct 1802 (German Wikisource, Henle edition text)",
+     "source_url": "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament",
+     "year": 1802,
+     "verified": "primary",
+     "note": "Context: he writes that it was impossible for him to say this to people. Never show without that."
+    },
+    {
+     "text_original": "… nur sie die Kunst, sie hielt mich zurück …",
+     "language": "de",
+     "hebrew": "…רק היא, האמנות, עצרה אותי…",
+     "answers_question_he": "מה החזיק אותך בחיים?",
+     "source_title": "Heiligenstädter Testament, 6 Oct 1802 (German Wikisource, Henle edition text)",
+     "source_url": "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament",
+     "year": 1802,
+     "verified": "primary",
+     "note": "Context: he had been close to ending his life. Sensitive content."
+    },
+    {
+     "text_original": "… in the theatre I am obliged to lean close up against the orchestra in order to understand the actors …",
+     "language": "en (translated from German)",
+     "hebrew": "…בתיאטרון אני חייב להישען ממש על התזמורת כדי להבין את השחקנים…",
+     "answers_question_he": "איך אתה מסתדר כשקשה לשמוע?",
+     "source_title": "Letter to Franz Wegeler, 29 June (1800/1801), Beethoven's Letters no. 14, Project Gutenberg",
+     "source_url": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+     "year": 1801,
+     "verified": "primary",
+     "note": "Public-domain translation by Lady Wallace (1866), which dates the letter 29 June 1800; modern scholarship dates it 1801. German original not opened."
+    },
+    {
+     "text_original": "I am now often at work on three or four things at the same time.",
+     "language": "en (translated from German)",
+     "hebrew": "עכשיו אני עובד הרבה פעמים על שלושה או ארבעה דברים בבת אחת.",
+     "answers_question_he": "איך אתה עובד?",
+     "source_title": "Letter to Franz Wegeler, 29 June (1800/1801), Beethoven's Letters no. 14, Project Gutenberg",
+     "source_url": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+     "year": 1801,
+     "verified": "primary",
+     "note": "Public-domain translation by Lady Wallace (1866), which dates the letter 29 June 1800; modern scholarship dates it 1801. German original not opened."
+    }
+   ]
+  },
+  {
+   "id": "keller",
+   "name_en": "Helen Keller",
+   "name_he": "הלן קלר",
+   "born": "1880-06-27",
+   "died": "1968-06-01",
+   "disability_he": "עיוורת וחירשת מגיל 19 חודשים, בעקבות מחלה.",
+   "known_for_he": "סופרת, מרצה ופעילה חברתית. האדם העיוור-חירש הראשון שקיבל תואר ראשון (רדקליף, 1904).",
+   "helped_by_he": "המורה אן סאליבן, שאייתה לה מילים לתוך כף היד וליוותה אותה כחמישים שנה, ואחריה פולי תומסון.",
+   "complicated_he": "ב-1915 תמכה ברופא משיקגו שסירב לנתח תינוק עם מומים, והציעה שוועדות רופאים יחליטו במקרים כאלה. זו עמדה אאוגנית, והיא מבוקרת עד היום.",
+   "complicated_source_url": "https://www.sanger.hosting.nyu.edu/articles/keller/",
+   "scene": {
+    "title_he": "הסיפור שלא היה שלה",
+    "date": "חורף 1892",
+    "place": "Perkins Institution for the Blind, Boston",
+    "text_en": "At eleven Helen Keller wrote a story, 'The Frost King', as a birthday present for the head of the Perkins Institution. After it was printed, people noticed how closely it matched a published story by Margaret Canby, which had apparently been read to her years earlier and which she did not remember. She was questioned by a panel of eight, four blind and four sighted, and her teacher Anne Sullivan was sent out of the room. The panel, according to the head's later letter, split evenly. That night she cried in bed and felt so cold she thought she would die before morning.",
+    "source_title": "Helen Keller, 'The Story of My Life', ch. XIV (Project Gutenberg)",
+    "source_url": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+    "verified": "primary"
+   },
+   "quotes": [
+    {
+     "text_original": "Indeed, I have ever since been tortured by the fear that what I write is not my own.",
+     "language": "en",
+     "hebrew": "מאז אני מתייסרת בפחד שמה שאני כותבת איננו שלי.",
+     "answers_question_he": "ממה את מפחדת כשאת כותבת?",
+     "source_title": "'The Story of My Life', ch. XIV",
+     "source_url": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+     "year": 1903,
+     "verified": "primary"
+    },
+    {
+     "text_original": "I cannot make notes during the lectures, because my hands are busy listening.",
+     "language": "en",
+     "hebrew": "אני לא יכולה לרשום בזמן ההרצאות, כי הידיים שלי עסוקות בהקשבה.",
+     "answers_question_he": "איך למדת באוניברסיטה?",
+     "source_title": "'The Story of My Life', ch. XX",
+     "source_url": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt",
+     "year": 1903,
+     "verified": "primary"
+    },
+    {
+     "text_original": "My hand is to me what your hearing and sight together are to you.",
+     "language": "en",
+     "hebrew": "היד שלי היא בשבילי מה שהשמיעה והראייה יחד הן בשבילכם.",
+     "answers_question_he": "איך את מכירה את העולם?",
+     "source_title": "'The World I Live In', ch. I, 'The Seeing Hand'",
+     "source_url": "https://gutenberg.org/files/27683/old/27683-h/27683-h.htm",
+     "year": 1908,
+     "verified": "primary"
+    },
+    {
+     "text_original": "I tell you, the chief handicap of the blind is not blindness, but the attitude of seeing people towards them.",
+     "language": "en",
+     "hebrew": "אני אומרת לכם: המכשול העיקרי של העיוורים הוא לא העיוורון, אלא היחס של הרואים אליהם.",
+     "answers_question_he": "איך אנשים מתייחסים אלייך?",
+     "source_title": "Speech in Washington, D.C. for the American Foundation for the Blind, 1925 (AFB, holder of the Helen Keller Archive)",
+     "source_url": "https://afb.org/about-afb/history/helen-keller/quotes/helen-keller-quotes-progress",
+     "year": 1925,
+     "verified": "primary",
+     "note": "Wording and date as published by AFB's own archive page; the speech manuscript itself was not opened. Another AFB page dates it differently."
+    },
+    {
+     "text_original": "I guess I do, but I never stayed awake to see.",
+     "language": "en",
+     "hebrew": "אני מניחה שכן, אבל אף פעם לא נשארתי ערה כדי לבדוק.",
+     "answers_question_he": "את עוצמת עיניים כשאת ישנה?",
+     "source_title": "Vaudeville questions and answers, c. 1920-1922 (AFB, 'A Comic Duo')",
+     "source_url": "https://afb.org/about-afb/history/online-museums/anne-sullivan-miracle-worker/home-and-abroad/comic-duo",
+     "year": "c. 1920-1922",
+     "verified": "primary",
+     "note": "The question is the audience's original one. Fifth, optional quote. The answer may be scripted stage material."
+    }
+   ]
+  },
+  {
+   "id": "perlman",
+   "name_en": "Itzhak Perlman",
+   "name_he": "יצחק פרלמן",
+   "born": "1945-08-31",
+   "died": null,
+   "disability_he": "חלה בפוליו בגיל ארבע. הולך עם סדים וקביים, ובשנים האחרונות נע בעיקר בקלנועית. מנגן בישיבה.",
+   "known_for_he": "כנר ומנצח שנולד בתל אביב, ומורה בג'וליארד.",
+   "helped_by_he": "הוריו, חיים ושושנה, שחיפשו לו טיפולים ומצאו לו מורה לכינור. בהמשך, קביים וקלנועית.",
+   "complicated_he": "בהשבעת אובמה ב-2009 שמע הקהל הקלטה שהוא ושותפיו לרביעייה הכינו יומיים קודם, בגלל הקור. היו שלעגו, והוא אמר שכל דרך אחרת הייתה נגמרת באסון.",
+   "complicated_source_url": "https://www.cbsnews.com/news/inaugural-performance-was-recorded/",
+   "scene": {
+    "title_he": "לבד בשדה התעופה",
+    "date": "31 במרץ 2014",
+    "place": "Toronto Pearson International Airport, Canada",
+    "text_en": "Itzhak Perlman flew to Toronto to play at a charity concert, with airport assistance booked in advance. An attendant met him at the gate and went with him as far as a lift. Perlman had three bags, his crutches and his violin, and asked how he would get through customs on his own. The attendant, by his account, replied that he was not his personal assistant, and left. Perlman piled the luggage on his lap and drove his scooter on alone. Air Canada later apologised.",
+    "source_title": "Ludwig van Toronto, 1 April 2014 (apology: The Globe and Mail, 2 April 2014)",
+    "source_url": "https://classicalfm.ca/ludwig-van/toronto/2014/04/01/itzhak-perlman-mistreated-at-torontos-pearson-airport",
+    "verified": "secondary"
+   },
+   "quotes": [
+    {
+     "text_original": "I always have to say, loudly, 'I'm right here.'",
+     "language": "en",
+     "hebrew": "אני תמיד צריך להגיד בקול רם: \"אני כאן\".",
+     "answers_question_he": "איך אנשים מתייחסים אליך?",
+     "source_title": "Brain & Life (American Academy of Neurology), April 2023",
+     "source_url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "year": 2023,
+     "verified": "primary",
+     "note": "On airport staff who speak to his assistant instead of to him."
+    },
+    {
+     "text_original": "It's like climbing Mount Everest just to go to sleep.",
+     "language": "en",
+     "hebrew": "זה כמו לטפס על האוורסט רק כדי ללכת לישון.",
+     "answers_question_he": "מה קשה לך כשאתה נוסע?",
+     "source_title": "Brain & Life (American Academy of Neurology), April 2023",
+     "source_url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "year": 2023,
+     "verified": "primary",
+     "note": "On high beds in hotel rooms."
+    },
+    {
+     "text_original": "I never thought, 'Oh my goodness, I wish I could run like everybody else.'",
+     "language": "en",
+     "hebrew": "אף פעם לא חשבתי: \"אוי, הלוואי שיכולתי לרוץ כמו כולם\".",
+     "answers_question_he": "היית רוצה להיות כמו כולם?",
+     "source_title": "Brain & Life (American Academy of Neurology), April 2023",
+     "source_url": "https://www.brainhealth.com/voices/celebrity-profiles/violinist-itzhak-perlman-champions-accessibility",
+     "year": 2023,
+     "verified": "primary",
+     "note": "On his childhood."
+    },
+    {
+     "text_original": "I can't walk very well, but I'm not onstage to do walking.",
+     "language": "en",
+     "hebrew": "אני לא הולך כל כך טוב, אבל אני לא על הבמה כדי ללכת.",
+     "answers_question_he": "אנשים מסתכלים איך אתה עולה לבמה?",
+     "source_title": "NPR Morning Edition, 27 Nov 2015 (St. Louis Public Radio page)",
+     "source_url": "https://www.stlpr.org/post/itzhak-perlman-im-not-stage-walk-im-it-play",
+     "year": 2015,
+     "verified": "primary"
+    }
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "text": "When one door of happiness closes, another opens …",
+   "attributed_to": "Helen Keller",
+   "finding": "Not simply fake: she printed it, without credit, in 'We Bereaved' (1929) and again in 'The Open Door' (1957). She did not coin it: Quote Investigator found the full saying in a 1909 Vermont newspaper, credited without support to J. P. F. Richter. Not used.",
+   "url": "https://quoteinvestigator.com/2018/12/03/open-door/"
+  },
+  {
+   "text": "The best and most beautiful things in the world cannot be seen nor even touched, but just felt in the heart.",
+   "attributed_to": "Helen Keller",
+   "finding": "She wrote it at ten, in a letter to Rev. Phillips Brooks, 8 June 1891, but as something her teacher Anne Sullivan had told her. Credit to Sullivan if used.",
+   "url": "https://www.gutenberg.org/cache/epub/2397/pg2397.txt"
+  },
+  {
+   "text": "I am not sick. I am broken. (listed in the brief as a suspected fake)",
+   "attributed_to": "Frida Kahlo",
+   "finding": "NOT rejected. It is in TIME, 'Mexican Autobiography', 27 April 1953. Published only in English. Used above.",
+   "url": "https://time.com/archive/6620658/art-mexican-autobiography"
+  },
+  {
+   "text": "Nada vale más que la risa …",
+   "attributed_to": "Frida Kahlo",
+   "finding": "Not confirmed as a fake: The History of Art reports a diary passage behind it, studied by M. de la Luz Hurtado (2002), with crossings-out that the polished online version hides. The diary page itself was not opened. Not used.",
+   "url": "https://www.thehistoryofart.org/frida-kahlo/quotes/"
+  },
+  {
+   "text": "I used to think I was the strangest person in the world …",
+   "attributed_to": "Frida Kahlo",
+   "finding": "Misattributed: an anonymous 2008 PostSecret postcard, probably by Rebecca Katherine Martin.",
+   "url": "https://en.wikiquote.org/wiki/Frida_Kahlo"
+  },
+  {
+   "text": "I am my own muse …",
+   "attributed_to": "Frida Kahlo",
+   "finding": "Misattributed: a text by Oroma Elewa, published online in 2011.",
+   "url": "https://www.thehistoryofart.org/frida-kahlo/quotes/"
+  },
+  {
+   "text": "Painting completed my life.",
+   "attributed_to": "Frida Kahlo",
+   "finding": "Reported by Raquel Tibol from a 1953 interview, published 1954; original not opened. The draft fuses it with other statements into one quote. Not used.",
+   "url": "https://www.thehistoryofart.org/frida-kahlo/quotes/"
+  },
+  {
+   "text": "I am different, not less.",
+   "attributed_to": "Temple Grandin",
+   "finding": "No primary source found. It circulates on quote sites without a reference; one article links the phrase to how her mother presented her, and Grandin edited a 2012 book titled 'Different ... Not Less'. Not used as her words.",
+   "url": "https://www.edpost.com/stories/students-with-autism-are-different-not-less-and-other-lessons-from-temple-grandin"
+  },
+  {
+   "text": "I refuse to allow a disability to determine how I live my life.",
+   "attributed_to": "Christopher Reeve",
+   "finding": "Found only on quote sites and memorial pages, with no dated interview, speech or book reference. Not used.",
+   "url": "https://staff.washington.edu/chudler/reevef.html"
+  },
+  {
+   "text": "What makes Superman a hero is not that he has power …",
+   "attributed_to": "Christopher Reeve",
+   "finding": "Genuine, but from 1978 (D. M. Petrou, 'The Making of Superman'), 17 years before his injury. It is about acting the role, not disability.",
+   "url": "https://quoteinvestigator.com/2026/05/02/hero-wise/"
+  },
+  {
+   "text": "Dreams at first seem impossible, then improbable, then inevitable.",
+   "attributed_to": "Christopher Reeve",
+   "finding": "Genuine: Democratic National Convention, 26 August 1996. The draft drops his condition, 'when we summon the will'.",
+   "url": "https://widescreenings.com/christopher-reeve-dnc-1996-convention.html"
+  },
+  {
+   "text": "Make music with what you have left (the three-string concert)",
+   "attributed_to": "Itzhak Perlman",
+   "finding": "Snopes rates the story false: no review or record of such a concert. It spread from a 2001 newspaper column by Jack Riemer.",
+   "url": "https://www.snopes.com/music/artists/perlman.htm"
+  },
+  {
+   "text": "You don't play the violin with your feet.",
+   "attributed_to": "Itzhak Perlman",
+   "finding": "No source found. The verified equivalent is the NPR 2015 line used above. His other motto in the draft, about separating ability from disability, is genuine (Newsweek, 7 Sept 2022).",
+   "url": "https://primoartists.com/news/itzhak-perlman-speaks-with-newsweek-about-life-with-polio"
+  },
+  {
+   "text": "I never thought of being blind and black as a disadvantage.",
+   "attributed_to": "Stevie Wonder",
+   "finding": "Widely credited to a 2012 Guardian interview, which could not be opened. Seen only in secondary reports. Not used.",
+   "url": "https://www.biography.com/musicians/stevie-wonder-blindness-vision-loss"
+  },
+  {
+   "text": "The only true disability is a crushed spirit.",
+   "attributed_to": "Aimee Mullins",
+   "finding": "Appears in summaries of her TEDMED talk; exact wording not confirmed in the transcript read. Not used.",
+   "url": "https://singjupost.com/the-opportunity-of-adversity-aimee-mullins-full-transcript/"
+  }
+ ]
+}
